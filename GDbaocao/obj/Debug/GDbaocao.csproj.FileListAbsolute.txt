@@ -1,0 +1,16 @@
+D:\LT_Win\GDbaocao\GDbaocao\bin\Debug\GDbaocao.exe.config
+D:\LT_Win\GDbaocao\GDbaocao\bin\Debug\GDbaocao.exe
+D:\LT_Win\GDbaocao\GDbaocao\bin\Debug\GDbaocao.pdb
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.csproj.AssemblyReference.cache
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.Form1.resources
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.Properties.Resources.resources
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.csproj.GenerateResource.cache
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.csproj.CoreCompileInputs.cache
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.exe
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.pdb
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.exe.config
+D:\LT_Win\GDbaocao\GDbaocao\bin\Debug\EntityFramework.dll
+D:\LT_Win\GDbaocao\GDbaocao\bin\Debug\EntityFramework.SqlServer.dll
+D:\LT_Win\GDbaocao\GDbaocao\bin\Debug\EntityFramework.xml
+D:\LT_Win\GDbaocao\GDbaocao\bin\Debug\EntityFramework.SqlServer.xml
+D:\LT_Win\GDbaocao\GDbaocao\obj\Debug\GDbaocao.csproj.Up2Date
